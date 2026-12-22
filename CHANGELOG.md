@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.0] - 2026-12-22
+
+### Modifié
+
+- Nouveau profil : une seule image, qui change avec le thème clair ou sombre de GitHub.
+
 ## [1.3.0] - 2026-11-11
 
 ### Modifié
